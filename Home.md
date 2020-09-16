@@ -1,2 +1,1 @@
-Welcome to the HorizonSideRobots.jl wiki!
-????
+[Руководство по программированию](https://github.com/Vibof/ProgrammingManual)
